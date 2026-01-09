@@ -31,7 +31,7 @@ It is designed to be:
 
 ##  Authentication Flow
 
-### 1️⃣ Login / Signup
+###  Login / Signup
 
 The frontend communicates **directly with the Auth Service** for authentication.
 
@@ -50,7 +50,7 @@ The Auth Service:
 
 ---
 
-### 2️⃣ Secure API Access
+### Secure API Access
 
 All protected API requests flow through the **API Gateway**:
 
@@ -67,7 +67,7 @@ The API Gateway:
 
 ---
 
-### 3️⃣ Token Verification (JWKS)
+### Token Verification (JWKS)
 
 The API Gateway fetches public keys from:
 
